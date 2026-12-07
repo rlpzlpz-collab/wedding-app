@@ -1,7 +1,7 @@
-export const fallbackLng = 'en';
-export const languages = ['id', 'en'];
-export const defaultNS = 'common';
-export const cookieName = 'i18next';
+export const fallbackLng = "es";
+export const languages = ["en", "es"];
+export const defaultNS = "common";
+export const cookieName = "i18next";
 
 // ----------------------------------------------------------------------
 
@@ -20,14 +20,14 @@ export function i18nOptions(lng = fallbackLng, ns = defaultNS) {
 // ----------------------------------------------------------------------
 
 export const changeLangMessages = {
-  id: {
-    success: 'Bahasa telah diubah!',
-    error: 'Kesalahan saat mengubah bahasa!',
-    loading: 'Memuat...',
-  },
   en: {
-    success: 'Language has been changed!',
-    error: 'Error changing language!',
-    loading: 'Loading...',
+    success: "Language has been changed!",
+    error: "Error changing language!",
+    loading: "Loading...",
+  },
+  es: {
+    success: "¡El idioma ha sido cambiado!",
+    error: "¡Error al cambiar el idioma!",
+    loading: "Cargando...",
   },
 };

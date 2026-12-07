@@ -1,25 +1,25 @@
 export const WEDDING_CONFIG = {
-  date: new Date('2025-10-15T16:00:00'),
+  date: new Date("2027-03-13T16:00:00"),
   bride: {
-    name: 'Mio',
-    fullName: 'Akiyama Mio',
-    photo: '/assets/images/bride-circle.png',
+    name: "Nora",
+    fullName: "Nora Edith Ruiz Sauceda",
+    photo: "/assets/images/bride-circle.png",
   },
   groom: {
-    name: 'Fiqri',
-    fullName: 'M Fiqri Haikhar Anwar',
-    photo: '/assets/images/groom-circle.png',
+    name: "Ricardo",
+    fullName: "Ricardo López López",
+    photo: "/assets/images/groom-circle.png",
   },
   venue: {
     ceremony: {
-      name: 'Masjid Songkok Recca Bone',
-      address: 'Jl. Jend. Ahmad Yani',
-      time: '4:00 PM',
+      name: "Parroquia del Rosario de Monterrey",
+      address: "Río Támesis 101, Roma, Distrito Tec, 64700 Monterrey, N.L.",
+      time: "4:00 PM",
     },
     reception: {
-      name: 'Hotel Novena Bone',
-      address: 'Jl. Jend. Ahmad Yani No.25',
-      time: '6:30 PM',
+      name: "La Herencia Monterrey",
+      address: "Quinta San Jorge, 67318 Santiago, N.L.",
+      time: "8:00 PM",
     },
   },
 };

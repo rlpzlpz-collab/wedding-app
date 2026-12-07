@@ -1,32 +1,32 @@
-'use client';
+"use client";
 
-import { useTranslate } from '@/locales';
-import { motion } from 'motion/react';
-import { useCallback } from 'react';
+import { useTranslate } from "@/locales";
+import { motion } from "motion/react";
+import { useCallback } from "react";
 
 // Language Toggle Button Component
 export function LanguageToggle() {
   const { onChangeLang, currentLang } = useTranslate();
 
-  const isIndonesian = currentLang?.value === 'id';
+  const isSpanish = currentLang?.value === "es";
 
   const handleChangeLang = useCallback(
     (newLang: string) => {
       onChangeLang(newLang);
     },
-    [onChangeLang]
+    [onChangeLang],
   );
 
   return (
     <motion.button
-      onClick={() => handleChangeLang(isIndonesian ? 'en' : 'id')}
+      onClick={() => handleChangeLang(isSpanish ? "en" : "es")}
       initial={{ opacity: 0, scale: 0.8 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.3, delay: 0.6 }}
       whileHover={{ scale: 1.05 }}
       whileTap={{ scale: 0.95 }}
       className="relative flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-4 py-2 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium transition-all duration-300 group overflow-hidden cursor-pointer text-gray-600 hover:text-blue-500 hover:bg-blue-50/80"
-      title={`Switch to ${isIndonesian ? 'English' : 'Bahasa Indonesia'}`}
+      title={isSpanish ? "Switch to English" : "Cambiar a Español"}
     >
       {/* Icon with Flag Animation */}
       <motion.span
@@ -37,11 +37,11 @@ export function LanguageToggle() {
         transition={{
           duration: 2,
           repeat: Infinity,
-          ease: 'easeInOut',
+          ease: "easeInOut",
         }}
         whileHover={{ scale: 1.2, rotate: 10 }}
       >
-        {isIndonesian ? '🇮🇩' : '🇺🇸'}
+        {isSpanish ? "🇲🇽" : "🇺🇸"}
       </motion.span>
 
       {/* Language Label */}
@@ -51,7 +51,7 @@ export function LanguageToggle() {
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.3, delay: 0.7 }}
       >
-        {isIndonesian ? 'ID' : 'EN'}
+        {isSpanish ? "ES" : "EN"}
       </motion.span>
 
       {/* Hover Ripple Effect */}
@@ -59,7 +59,7 @@ export function LanguageToggle() {
         className="absolute inset-0 rounded-lg sm:rounded-xl opacity-0 group-hover:opacity-10 transition-opacity duration-300"
         style={{
           background:
-            'radial-gradient(circle at center, #3b82f6 0%, transparent 70%)',
+            "radial-gradient(circle at center, #3b82f6 0%, transparent 70%)",
         }}
       />
 

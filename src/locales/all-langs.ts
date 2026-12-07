@@ -4,17 +4,17 @@
 
 export const allLangs = [
   {
-    value: 'en',
-    label: 'English',
-    countryCode: 'EN',
-    adapterLocale: 'en',
-    numberFormat: { code: 'id-ID', currency: 'IDR' },
+    value: 'es',
+    label: 'Español',
+    countryCode: 'MX',
+    adapterLocale: 'es',
+    numberFormat: { code: 'es-MX', currency: 'MXN' },
   },
   {
-    value: 'id',
-    label: 'Indonesia',
-    countryCode: 'ID',
-    adapterLocale: 'id',
-    numberFormat: { code: 'id-ID', currency: 'IDR' },
+    value: 'en',
+    label: 'English',
+    countryCode: 'US',
+    adapterLocale: 'en',
+    numberFormat: { code: 'en-US', currency: 'USD' },
   },
 ];

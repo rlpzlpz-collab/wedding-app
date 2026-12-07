@@ -1,19 +1,19 @@
-import type { Metadata } from 'next';
-import { Poppins } from 'next/font/google';
-import './globals.css';
-import { LangProvider, LocalizationProvider } from '@/locales';
-import { Toaster } from 'sonner';
+import type { Metadata } from "next";
+import { Poppins } from "next/font/google";
+import "./globals.css";
+import { LangProvider, LocalizationProvider } from "@/locales";
+import { Toaster } from "sonner";
 
 const poppins = Poppins({
-  variable: '--font-poppins',
-  subsets: ['latin'],
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
+  variable: "--font-poppins",
+  subsets: ["latin"],
+  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
 });
 
 export const metadata: Metadata = {
-  title: 'The Wedding of Fiqri & Beloved',
+  title: "La Boda de Ricardo y Nora",
   description:
-    'Join us in celebrating the union of Fiqri and his beloved. Discover our love story, wedding details, and more.',
+    "Acompáñanos a celebrar nuestra boda el 13 de marzo de 2027. Conoce nuestra historia de amor, los detalles del evento y confirma tu asistencia.",
 };
 
 export default function RootLayout({
@@ -22,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="es">
       <body className={`${poppins.variable} antialiased`}>
         <LangProvider>
           <LocalizationProvider>

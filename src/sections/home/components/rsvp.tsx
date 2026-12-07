@@ -1,20 +1,20 @@
-'use client';
+"use client";
 
-import { useState } from 'react';
-import { motion } from 'motion/react';
-import { useInView } from 'react-intersection-observer';
-import { useTranslation } from 'react-i18next';
+import { useState } from "react";
+import { motion } from "motion/react";
+import { useInView } from "react-intersection-observer";
+import { useTranslation } from "react-i18next";
 
 export const RSVP = () => {
-  const { t } = useTranslation('home');
+  const { t } = useTranslation("home");
 
   const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    attendance: '',
-    guests: '1',
-    dietaryRestrictions: '',
-    message: '',
+    name: "",
+    email: "",
+    attendance: "",
+    guests: "1",
+    dietaryRestrictions: "",
+    message: "",
   });
 
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -33,12 +33,12 @@ export const RSVP = () => {
     setTimeout(() => {
       setIsSubmitted(false);
       setFormData({
-        name: '',
-        email: '',
-        attendance: '',
-        guests: '1',
-        dietaryRestrictions: '',
-        message: '',
+        name: "",
+        email: "",
+        attendance: "",
+        guests: "1",
+        dietaryRestrictions: "",
+        message: "",
       });
     }, 3000);
   };
@@ -46,7 +46,7 @@ export const RSVP = () => {
   const handleChange = (
     e: React.ChangeEvent<
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-    >
+    >,
   ) => {
     setFormData((prev) => ({
       ...prev,
@@ -68,10 +68,10 @@ export const RSVP = () => {
               <span className="text-4xl">✅</span>
             </div>
             <h3 className="text-2xl sm:text-3xl md:text-4xl font-serif text-gray-800 mb-4">
-              {t('rsvp.thank-you')}
+              {t("rsvp.thank-you")}
             </h3>
             <p className="text-gray-600 text-base sm:text-lg md:text-xl">
-              {t('rsvp.thank-you-received')}
+              {t("rsvp.thank-you-received")}
             </p>
             <div className="mt-6 text-2xl">💕</div>
           </motion.div>
@@ -94,11 +94,11 @@ export const RSVP = () => {
           className="text-center mb-12"
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-gray-800 mb-4">
-            {t('rsvp.title')}
+            {t("rsvp.title")}
           </h2>
           <div className="w-24 h-px bg-rose-400 mx-auto mb-6"></div>
           <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
-            {t('rsvp.subtitle')}
+            {t("rsvp.subtitle")}
           </p>
         </motion.div>
 
@@ -111,7 +111,7 @@ export const RSVP = () => {
           >
             <div className="bg-white rounded-3xl p-8 shadow-xl border border-rose-100">
               <h3 className="text-xl sm:text-2xl md:text-3xl font-serif text-gray-800 mb-6 text-center">
-                {t('rsvp.confirm-attendance')}
+                {t("rsvp.confirm-attendance")}
               </h3>
 
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -121,7 +121,7 @@ export const RSVP = () => {
                     htmlFor="name"
                     className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
                   >
-                    {t('rsvp.full-name')} *
+                    {t("rsvp.full-name")} *
                   </label>
                   <input
                     type="text"
@@ -131,7 +131,7 @@ export const RSVP = () => {
                     onChange={handleChange}
                     required
                     className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
-                    placeholder={t('rsvp.full-name')}
+                    placeholder={t("rsvp.full-name")}
                   />
                 </div>
                 {/* Email */}
@@ -140,7 +140,7 @@ export const RSVP = () => {
                     htmlFor="email"
                     className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
                   >
-                    {t('rsvp.email-address')} *
+                    {t("rsvp.email-address")} *
                   </label>
                   <input
                     type="email"
@@ -150,7 +150,7 @@ export const RSVP = () => {
                     onChange={handleChange}
                     required
                     className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
-                    placeholder={t('rsvp.email-address')}
+                    placeholder={t("rsvp.email-address")}
                   />
                 </div>
                 {/* Attendance */}
@@ -159,7 +159,7 @@ export const RSVP = () => {
                     htmlFor="attendance"
                     className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
                   >
-                    {t('rsvp.will-attend')} *
+                    {t("rsvp.will-attend")} *
                   </label>
                   <select
                     id="attendance"
@@ -169,19 +169,19 @@ export const RSVP = () => {
                     required
                     className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
                   >
-                    <option value="">{t('rsvp.please-select')}</option>
-                    <option value="yes">{t('rsvp.yes-there')}</option>
-                    <option value="no">{t('rsvp.no-cant')}</option>
+                    <option value="">{t("rsvp.please-select")}</option>
+                    <option value="yes">{t("rsvp.yes-there")}</option>
+                    <option value="no">{t("rsvp.no-cant")}</option>
                   </select>
                 </div>
                 {/* Number of Guests */}
-                {formData.attendance === 'yes' && (
+                {formData.attendance === "yes" && (
                   <div>
                     <label
                       htmlFor="guests"
                       className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
                     >
-                      {t('rsvp.number-guests')}
+                      {t("rsvp.number-guests")}
                     </label>
                     <select
                       id="guests"
@@ -190,21 +190,21 @@ export const RSVP = () => {
                       onChange={handleChange}
                       className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
                     >
-                      <option value="1">1 {t('rsvp.guest-count')}</option>
-                      <option value="2">2 {t('rsvp.guests-count')}</option>
-                      <option value="3">3 {t('rsvp.guests-count')}</option>
-                      <option value="4">4 {t('rsvp.guests-count')}</option>
+                      <option value="1">1 {t("rsvp.guest-count")}</option>
+                      <option value="2">2 {t("rsvp.guests-count")}</option>
+                      <option value="3">3 {t("rsvp.guests-count")}</option>
+                      <option value="4">4 {t("rsvp.guests-count")}</option>
                     </select>
                   </div>
                 )}
                 {/* Dietary Restrictions */}
-                {formData.attendance === 'yes' && (
+                {formData.attendance === "yes" && (
                   <div>
                     <label
                       htmlFor="dietaryRestrictions"
                       className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
                     >
-                      {t('rsvp.dietary-restrictions')}
+                      {t("rsvp.dietary-restrictions")}
                     </label>
                     <input
                       type="text"
@@ -213,7 +213,7 @@ export const RSVP = () => {
                       value={formData.dietaryRestrictions}
                       onChange={handleChange}
                       className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
-                      placeholder={t('rsvp.dietary-placeholder')}
+                      placeholder={t("rsvp.dietary-placeholder")}
                     />
                   </div>
                 )}
@@ -223,7 +223,7 @@ export const RSVP = () => {
                     htmlFor="message"
                     className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
                   >
-                    {t('rsvp.message-couple')}
+                    {t("rsvp.message-couple")}
                   </label>
                   <textarea
                     id="message"
@@ -232,7 +232,7 @@ export const RSVP = () => {
                     onChange={handleChange}
                     rows={4}
                     className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300 resize-none"
-                    placeholder={t('rsvp.message-placeholder')}
+                    placeholder={t("rsvp.message-placeholder")}
                   />
                 </div>
 
@@ -241,7 +241,7 @@ export const RSVP = () => {
                   type="submit"
                   className="w-full bg-gradient-to-r from-rose-400 to-pink-500 text-white py-4 px-6 rounded-xl font-medium text-base sm:text-lg hover:from-rose-500 hover:to-pink-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
                 >
-                  {t('rsvp.send-rsvp')}
+                  {t("rsvp.send-rsvp")}
                 </button>
               </form>
             </div>
@@ -262,15 +262,15 @@ export const RSVP = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-800 text-sm sm:text-base">
-                    {t('rsvp.deadline')}
+                    {t("rsvp.deadline")}
                   </h4>
                   <p className="text-gray-600 text-xs sm:text-sm">
-                    {t('rsvp.deadline-date')}
+                    {t("rsvp.deadline-date")}
                   </p>
                 </div>
               </div>
               <p className="text-gray-600 text-xs sm:text-sm">
-                {t('rsvp.deadline-help')}
+                {t("rsvp.deadline-help")}
               </p>
             </div>
 
@@ -282,16 +282,38 @@ export const RSVP = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-800 text-sm sm:text-base">
-                    {t('rsvp.questions')}
+                    {t("rsvp.questions")}
                   </h4>
                   <p className="text-gray-600 text-xs sm:text-sm">
-                    {t('rsvp.questions-help')}
+                    {t("rsvp.questions-help")}
                   </p>
                 </div>
               </div>
               <div className="space-y-2 text-xs sm:text-sm text-gray-600">
-                <p>📧 wedding@fihaa.my.id</p>
-                <p>📱 (555) 123-4567</p>
+                <p>
+                  📱{" "}
+                  <a
+                    href="https://wa.me/528110107414?text=Hola,%20tengo%20una%20duda%20sobre%20la%20boda"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#25d366] hover:underline"
+                  >
+                    WhatsApp Ricardo
+                  </a>{" "}
+                  - (81) 1010 7414
+                </p>
+                <p>
+                  📱{" "}
+                  <a
+                    href="https://wa.me/528110087524?text=Hola,%20tengo%20una%20duda%20sobre%20la%20boda"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#25d366] hover:underline"
+                  >
+                    WhatsApp Nora
+                  </a>{" "}
+                  - (81) 1008 7524
+                </p>
               </div>
             </div>
 
@@ -303,15 +325,15 @@ export const RSVP = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-800 text-sm sm:text-base">
-                    {t('rsvp.gift-registry')}
+                    {t("rsvp.gift-registry")}
                   </h4>
                   <p className="text-gray-600 text-xs sm:text-sm">
-                    {t('rsvp.presence-present')}
+                    {t("rsvp.presence-present")}
                   </p>
                 </div>
               </div>
               <p className="text-gray-600 text-xs sm:text-sm mb-4">
-                {t('rsvp.registry-text')}
+                {t("rsvp.registry-text")}
               </p>
               <div className="flex flex-wrap gap-2">
                 <span className="bg-white/60 px-3 py-1 rounded-full text-xs font-medium text-gray-700">

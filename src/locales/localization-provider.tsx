@@ -1,11 +1,11 @@
-'use client';
+"use client";
 
-import 'dayjs/locale/en';
-import 'dayjs/locale/id';
+import "dayjs/locale/en";
+import "dayjs/locale/es";
 
-import dayjs from 'dayjs';
+import dayjs from "dayjs";
 
-import { useTranslate } from './use-locales';
+import { useTranslate } from "./use-locales";
 
 // ----------------------------------------------------------------------
 

@@ -1,8 +1,8 @@
-'use client';
+"use client";
 
-import { motion } from 'motion/react';
-import { useTranslation } from 'react-i18next';
-import { useInView } from 'react-intersection-observer';
+import { motion } from "motion/react";
+import { useTranslation } from "react-i18next";
+import { useInView } from "react-intersection-observer";
 
 interface ClosingMessageProps {
   bride: string;
@@ -10,7 +10,7 @@ interface ClosingMessageProps {
 }
 
 export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
-  const { t } = useTranslation('home');
+  const { t } = useTranslation("home");
 
   const [ref, inView] = useInView({
     triggerOnce: true,
@@ -30,7 +30,7 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
           className="mb-12"
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-gray-800 mb-6">
-            {t('closing-message.title')}
+            {t("closing-message.title")}
           </h2>
           <div className="w-24 h-px bg-rose-500 mx-auto mb-8"></div>
         </motion.div>
@@ -42,13 +42,13 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
           className="bg-white/60 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-xl border border-white/40 mb-12"
         >
           <p className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-gray-700 leading-relaxed mb-6 font-light">
-            &quot;{t('closing-message.quote')}&quot;
+            &quot;{t("closing-message.quote")}&quot;
           </p>
           <div className="text-base sm:text-lg text-gray-600">
-            {t('closing-message.with-love')}
+            {t("closing-message.with-love")}
           </div>
           <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-serif text-rose-600 mt-2">
-            {groom} & {bride}
+            Nora & Ricardo
           </div>
         </motion.div>
 
@@ -60,16 +60,16 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
         >
           <div className="flex justify-center space-x-4 text-2xl sm:text-3xl md:text-4xl">
             <span className="animate-bounce">💕</span>
-            <span className="animate-bounce" style={{ animationDelay: '0.1s' }}>
+            <span className="animate-bounce" style={{ animationDelay: "0.1s" }}>
               💖
             </span>
-            <span className="animate-bounce" style={{ animationDelay: '0.2s' }}>
+            <span className="animate-bounce" style={{ animationDelay: "0.2s" }}>
               💕
             </span>
           </div>
 
           <p className="text-sm sm:text-base text-gray-600">
-            #FiqriAndMio2025 #LoveWins #ForeverStartsNow
+            {t("closing-message.hashtags")}
           </p>
         </motion.div>
 
@@ -81,7 +81,7 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
           className="mt-16 pt-8 border-t border-white/40"
         >
           <p className="text-xs sm:text-sm text-gray-500">
-            Questions? Contact us at wedding@fihaa.my.id
+            {t("closing-message.contact")}
           </p>
         </motion.div>
       </div>
