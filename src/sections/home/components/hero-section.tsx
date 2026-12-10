@@ -18,12 +18,12 @@ export const HeroSection = ({
   const { t } = useTranslation("home");
 
   return (
-    <div className="h-screen bg-gradient-to-br from-rose-100 via-pink-50 to-purple-100 relative overflow-hidden">
+    <div className="h-screen bg-gradient-to-br from-[#c3d0e1] via-[#f4f1ec] to-[#c3d0e1] relative overflow-hidden">
       {/* Background Decorations */}
       <div className="absolute inset-0">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-rose-200/30 rounded-full blur-3xl"></div>
-        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-purple-200/30 rounded-full blur-3xl"></div>
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-pink-200/20 rounded-full blur-3xl"></div>
+        <div className="absolute -top-40 -right-40 w-80 h-80 bg-[#9ba998]/30 rounded-full blur-3xl"></div>
+        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-[#8799a7]/30 rounded-full blur-3xl"></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#f4f1ec]/30 rounded-full blur-3xl"></div>
       </div>
 
       {/* Content */}
@@ -42,11 +42,11 @@ export const HeroSection = ({
               </div>
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-serif text-gray-800 mb-6 leading-tight">
                 {t("hero.our")}
-                <span className="block bg-gradient-to-r from-rose-500 to-pink-600 bg-clip-text text-transparent">
+                <span className="block bg-gradient-to-r from-[#8799a7] to-[#9ba998] bg-clip-text text-transparent">
                   {t("hero.wedding")}
                 </span>
               </h1>
-              <div className="w-32 h-px bg-gradient-to-r from-transparent via-rose-400 to-transparent mx-auto"></div>
+              <div className="w-32 h-px bg-gradient-to-r from-transparent via-[#727f6e] to-transparent mx-auto"></div>
             </motion.div>
 
             {/* Couple Photos */}
@@ -59,7 +59,7 @@ export const HeroSection = ({
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 md:gap-8 lg:gap-10 mb-4 sm:mb-6">
                 {/* Bride */}
                 <div className="text-center flex-shrink-0 justify-items-center">
-                  <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 bg-gradient-to-br from-rose-200 to-pink-300 rounded-full flex items-center justify-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-3 sm:mb-4 shadow-lg">
+                  <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 bg-gradient-to-br from-[#f4f1ec] to-[#9ba998] rounded-full flex items-center justify-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-3 sm:mb-4 shadow-lg">
                     👰🏻‍♀️
                   </div>
                   <div className="w-28 sm:w-32 md:w-40 lg:w-48 xl:w-56 mx-auto px-2">
@@ -84,8 +84,12 @@ export const HeroSection = ({
 
                 {/* Groom */}
                 <div className="text-center flex-shrink-0 justify-items-center">
-                  <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 bg-gradient-to-br from-blue-200 to-indigo-300 rounded-full flex items-center justify-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-3 sm:mb-4 shadow-lg">
-                    🤵🏻‍♂️
+                  <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 bg-gradient-to-br from-[#f4f1ec] to-[#8799a7] rounded-full flex items-center justify-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-3 sm:mb-4 shadow-lg">
+                    <img
+                      src={couple.groom.emoji}
+                      alt={couple.groom.name}
+                      className="w-8 h-8 sm:w-9 sm:h-9 md:w-12 md:h-12 lg:w-16 lg:h-16 object-contain"
+                    />
                   </div>
                   <div className="w-28 sm:w-32 md:w-40 lg:w-48 xl:w-56 mx-auto px-2">
                     <h3
@@ -110,7 +114,7 @@ export const HeroSection = ({
                 onClick={() => onScrollToSection("rsvp")}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-gradient-to-r from-rose-500 to-pink-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base md:text-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
+                className="bg-gradient-to-r from-[#97ccf5] to-[#427ca8] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base md:text-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
               >
                 {t("navigation.rsvp")}
               </motion.button>

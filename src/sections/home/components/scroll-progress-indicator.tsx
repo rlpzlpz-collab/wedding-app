@@ -1,7 +1,7 @@
-'use client';
+"use client";
 
-import { NAVIGATION_SECTIONS } from '@/constants';
-import { motion } from 'motion/react';
+import { NAVIGATION_SECTIONS } from "@/constants";
+import { motion } from "motion/react";
 
 interface ScrollProgressIndicatorProps {
   activeSection: string;
@@ -16,7 +16,7 @@ export default function ScrollProgressIndicator({
 
   return (
     <motion.div
-      className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-rose-500 via-purple-500 to-blue-500 origin-left z-40"
+      className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#97ccf5] via-[#427ca8] to-[#8799a7] origin-left z-40"
       initial={{ scaleX: 0 }}
       animate={{ scaleX: progress }}
       transition={{ duration: 0.3 }}

@@ -4,11 +4,13 @@ export const WEDDING_CONFIG = {
     name: "Nora",
     fullName: "Nora Edith Ruiz Sauceda",
     photo: "/assets/images/bride-circle.png",
+    emoji: "/assets/images/bride-emoji.png",
   },
   groom: {
     name: "Ricardo",
     fullName: "Ricardo López López",
     photo: "/assets/images/groom-circle.png",
+    emoji: "/assets/images/groom-emoji.png",
   },
   venue: {
     ceremony: {
