@@ -34,7 +34,8 @@
     "story-text": "Nuestro camino comenzó con un simple hola y se ha convertido en la historia de amor más hermosa. Estamos emocionados de compartir este día especial con todos ustedes.",
     "the-groom": "El Novio",
     "the-bride": "La Novia",
-    "love-quote": "Eres con quien quiero compartir cada amanecer y cada atardecer."
+    "love-quote": "Después de todo este tiempo. Siempre.",
+    "book-quote": "Harry Potter y las Reliquias de la Muerte"
   },
   "details": {
     "title": "Detalles de la boda",
@@ -47,14 +48,14 @@
     "hours": "Horas",
     "minutes": "Minutos",
     "seconds": "Segundos",
-    "countdown-title": "Cuenta regresiva para siempre",
+    "countdown-title": "Cuenta regresiva",
     "countdown-subtitle": "Cada momento nos acerca a nuestro día especial",
     "days-until": "días para que digamos \"¡Sí, acepto!\"",
     "hours-until": "horas para que digamos \"¡Sí, acepto!\"",
     "minutes-until": "minutos para que digamos \"¡Sí, acepto!\"",
     "moment-arrived": "¡Ha llegado el momento! 💕",
     "join-us-text": "Acompáñanos mientras intercambiamos votos y celebramos el comienzo de nuestra vida juntos",
-    "mark-calendar": "¡Marca tu calendario! 📅",
+    "mark-calendar": "¡Marca tu calendario!",
     "add-to-calendar": "Agregar al Calendario",
     "message": "¡No te pierdas nuestro día especial! Agrega este evento a tu calendario y te enviaremos un recordatorio.",
     "ceremony": "Ceremonia",
@@ -64,7 +65,7 @@
     "dress-code": "Código de Vestimenta",
     "formal-attire": "Formal",
     "parking": "Estacionamiento",
-    "valet-available": "Valet Parking Disponible",
+    "valet-available": "Disponible",
     "contact": "Contacto",
     "our-wedding-day": "Nuestro Día de Boda",
     "join-us": "¡Acompáñanos en nuestro día especial!"

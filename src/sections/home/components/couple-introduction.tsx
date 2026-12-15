@@ -26,7 +26,7 @@ export const CoupleIntroduction = ({
   return (
     <div
       ref={ref}
-      className="py-20 px-4 bg-gradient-to-b from-white to-rose-50/30"
+      className="py-20 px-4 bg-gradient-to-b from-white to-[#c3d0e1c0]"
     >
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
@@ -39,7 +39,7 @@ export const CoupleIntroduction = ({
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-gray-800 mb-4">
             {t("couple.our-story")}
           </h2>
-          <div className="w-24 h-px bg-rose-400 mx-auto"></div>
+          <div className="w-24 h-px bg-[#608F76] mx-auto"></div>
           <p className="text-base sm:text-lg md:text-xl text-gray-600 mt-6 max-w-2xl mx-auto">
             {t("couple.story-text")}
           </p>
@@ -70,7 +70,7 @@ export const CoupleIntroduction = ({
             <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif text-gray-800 mb-2">
               {bride.fullName}
             </h3>
-            <p className="text-base sm:text-lg md:text-xl text-rose-600 mb-4 font-medium">
+            <p className="text-base sm:text-lg md:text-xl text-[#727f6e] mb-4 font-medium">
               {t("couple.the-bride")}
             </p>
             <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed max-w-md mx-auto lg:mx-0 lg:ml-auto">
@@ -79,9 +79,9 @@ export const CoupleIntroduction = ({
 
             {/* Decorative Elements */}
             <div className="mt-6 flex justify-center lg:justify-end space-x-2">
-              <div className="w-2 h-2 bg-rose-300 rounded-full"></div>
-              <div className="w-2 h-2 bg-rose-400 rounded-full"></div>
-              <div className="w-2 h-2 bg-rose-500 rounded-full"></div>
+              <div className="w-2 h-2 bg-[#C8D5B9] rounded-full"></div>
+              <div className="w-2 h-2 bg-[#8FAB8C] rounded-full"></div>
+              <div className="w-2 h-2 bg-[#5E7A5F] rounded-full"></div>
             </div>
           </motion.div>
 
@@ -135,7 +135,7 @@ export const CoupleIntroduction = ({
             <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif text-gray-800 mb-2">
               {groom.fullName}
             </h3>
-            <p className="text-base sm:text-lg md:text-xl text-blue-600 mb-4 font-medium">
+            <p className="text-base sm:text-lg md:text-xl text-[#8799a7] mb-4 font-medium">
               {t("couple.the-groom")}
             </p>
             <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed max-w-md mx-auto lg:mx-0">
@@ -144,9 +144,9 @@ export const CoupleIntroduction = ({
 
             {/* Decorative Elements */}
             <div className="mt-6 flex justify-center lg:justify-start space-x-2">
-              <div className="w-2 h-2 bg-blue-300 rounded-full"></div>
-              <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
-              <div className="w-2 h-2 bg-blue-500 rounded-full"></div>
+              <div className="w-2 h-2 bg-[#CAD5DF] rounded-full"></div>
+              <div className="w-2 h-2 bg-[#9AAFC2] rounded-full"></div>
+              <div className="w-2 h-2 bg-[#7D9AB3] rounded-full"></div>
             </div>
           </motion.div>
         </div>
@@ -162,7 +162,9 @@ export const CoupleIntroduction = ({
             <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-serif text-gray-700 italic mb-4">
               {t("couple.love-quote")}
             </p>
-            <p className="text-gray-500 text-xs sm:text-sm">— Clannad</p>
+            <p className="text-gray-500 text-xs sm:text-sm">
+              — {t("couple.book-quote")}
+            </p>
           </div>
         </motion.div>
       </div>

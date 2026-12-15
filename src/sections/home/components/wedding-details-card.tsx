@@ -1,18 +1,18 @@
-'use client';
+"use client";
 
-import { motion } from 'motion/react';
+import { motion } from "motion/react";
 import {
   formatWeddingTime,
   generateGoogleCalendarLink,
   generateMapLink,
-} from '@/lib/wedding-utils';
-import type { WeddingConfigType } from '@/types';
-import { useTranslation } from 'react-i18next';
-import { useTranslate } from '@/locales';
+} from "@/lib/wedding-utils";
+import type { WeddingConfigType } from "@/types";
+import { useTranslation } from "react-i18next";
+import { useTranslate } from "@/locales";
 
 interface WeddingDetailsCardProps {
   date: Date;
-  venue: WeddingConfigType['venue'];
+  venue: WeddingConfigType["venue"];
 }
 
 export const WeddingDetailsCard = ({
@@ -20,18 +20,18 @@ export const WeddingDetailsCard = ({
   venue,
 }: WeddingDetailsCardProps) => {
   const { currentLang } = useTranslate();
-  const { t } = useTranslation('home');
+  const { t } = useTranslation("home");
 
   const calendarEvent = {
-    title: t('details.our-wedding-day'),
+    title: t("details.our-wedding-day"),
     start: date,
     end: new Date(date.getTime() + 5 * 60 * 60 * 1000), // 5 hours later
-    description: t('details.join-us'),
+    description: t("details.join-us"),
     location: venue.ceremony.address,
   };
 
   return (
-    <div className="py-20 bg-gradient-to-br from-white to-rose-50/50">
+    <div className="py-20 bg-gradient-to-br from-white to-[#C8D5B9]/40">
       <div className="max-w-6xl mx-auto px-6">
         {/* Header */}
         <motion.div
@@ -42,11 +42,11 @@ export const WeddingDetailsCard = ({
           className="text-center mb-16"
         >
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-gray-800 mb-4">
-            {t('details.title')}
+            {t("details.title")}
           </h2>
-          <div className="w-24 h-px bg-rose-400 mx-auto mb-6"></div>
+          <div className="w-24 h-px bg-[#5E7A5F] mx-auto mb-6"></div>
           <p className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-2xl mx-auto">
-            {t('details.join-us-text')}
+            {t("details.join-us-text")}
           </p>
         </motion.div>
 
@@ -56,11 +56,11 @@ export const WeddingDetailsCard = ({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="relative bg-gradient-to-br from-white via-rose-50/30 to-pink-50/50 rounded-3xl shadow-2xl p-8 sm:p-10 md:p-12 mb-12 border border-rose-100/50 overflow-hidden group"
+          className="relative bg-gradient-to-br from-white via-[#C8D5B9]/20 to-[#C8D5B9]/40 rounded-3xl shadow-2xl p-8 sm:p-10 md:p-12 mb-12 border border-[#C8D5B9]/60 overflow-hidden group"
         >
           {/* Background Decorations */}
-          <div className="absolute -top-20 -right-20 w-40 h-40 bg-gradient-to-br from-rose-200/20 to-pink-200/20 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-500"></div>
-          <div className="absolute -bottom-20 -left-20 w-40 h-40 bg-gradient-to-br from-purple-200/20 to-rose-200/20 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-500"></div>
+          <div className="absolute -top-20 -right-20 w-40 h-40 bg-gradient-to-br from-[#C8D5B9]/40 to-[#8FAB8C]/20 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-500"></div>
+          <div className="absolute -bottom-20 -left-20 w-40 h-40 bg-gradient-to-br from-[#8FAB8C]/20 to-[#C8D5B9]/40 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-500"></div>
 
           <div className="relative z-10">
             {/* Save the Date Header */}
@@ -70,11 +70,11 @@ export const WeddingDetailsCard = ({
                 whileInView={{ scale: 1, opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className="inline-flex items-center gap-3 bg-gradient-to-r from-rose-500/10 to-pink-500/10 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-rose-200/50"
+                className="inline-flex items-center gap-3 bg-gradient-to-r from-[#8FAB8C]/15 to-[#C8D5B9]/30 backdrop-blur-sm rounded-full px-6 py-3 mb-6 border border-[#8FAB8C]/40"
               >
-                <span className="text-2xl">💕</span>
-                <span className="text-sm sm:text-base font-semibold text-rose-600 tracking-wide uppercase">
-                  {t('details.date')}
+                <span className="text-2xl">🤍</span>
+                <span className="text-sm sm:text-base font-semibold text-[#5E7A5F] tracking-wide uppercase">
+                  {t("details.date")}
                 </span>
               </motion.div>
             </div>
@@ -89,13 +89,13 @@ export const WeddingDetailsCard = ({
                 transition={{ duration: 0.5, delay: 0.4 }}
                 className="text-center group-hover:scale-105 transition-transform duration-300 flex-1 sm:flex-none"
               >
-                <div className="bg-gradient-to-br from-rose-500 to-pink-600 text-white rounded-2xl p-4 sm:p-6 shadow-lg mb-2 h-24 sm:h-28 md:h-32 lg:h-36 flex flex-col items-center justify-center min-w-[100px] sm:min-w-[120px] md:min-w-[140px]">
+                <div className="bg-gradient-to-br from-[#8FAB8C] to-[#5E7A5F] text-white rounded-2xl p-4 sm:p-6 shadow-lg mb-2 h-24 sm:h-28 md:h-32 lg:h-36 flex flex-col items-center justify-center min-w-[100px] sm:min-w-[120px] md:min-w-[140px]">
                   <div className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-none">
                     {date.getDate()}
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm font-medium text-gray-500 uppercase tracking-wider mt-3">
-                  {t('details.day')}
+                  {t("details.day")}
                 </p>
               </motion.div>
 
@@ -107,11 +107,11 @@ export const WeddingDetailsCard = ({
                 transition={{ duration: 0.5, delay: 0.5 }}
                 className="text-center group-hover:scale-105 transition-transform duration-300 flex-1 sm:flex-none"
               >
-                <div className="bg-gradient-to-br from-purple-500 to-indigo-600 text-white rounded-2xl p-4 sm:p-6 shadow-lg mb-2 h-24 sm:h-28 md:h-32 lg:h-36 flex flex-col items-center justify-center min-w-[100px] sm:min-w-[120px] md:min-w-[140px]">
+                <div className="bg-gradient-to-br from-[#8FAB8C] to-[#5E7A5F] text-white rounded-2xl p-4 sm:p-6 shadow-lg mb-2 h-24 sm:h-28 md:h-32 lg:h-36 flex flex-col items-center justify-center min-w-[100px] sm:min-w-[120px] md:min-w-[140px]">
                   <div className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-none mb-1">
                     {date
                       .toLocaleDateString(currentLang.numberFormat.code, {
-                        month: 'short',
+                        month: "short",
                       })
                       .toUpperCase()}
                   </div>
@@ -120,7 +120,7 @@ export const WeddingDetailsCard = ({
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm font-medium text-gray-500 uppercase tracking-wider mt-3">
-                  {t('details.month')} & {t('details.year')}
+                  {t("details.month")} & {t("details.year")}
                 </p>
               </motion.div>
 
@@ -132,13 +132,13 @@ export const WeddingDetailsCard = ({
                 transition={{ duration: 0.5, delay: 0.6 }}
                 className="text-center group-hover:scale-105 transition-transform duration-300 flex-1 sm:flex-none"
               >
-                <div className="bg-gradient-to-br from-emerald-500 to-teal-600 text-white rounded-2xl p-4 sm:p-6 shadow-lg mb-2 h-24 sm:h-28 md:h-32 lg:h-36 flex flex-col items-center justify-center min-w-[100px] sm:min-w-[120px] md:min-w-[140px]">
+                <div className="bg-gradient-to-br from-[#8FAB8C] to-[#5E7A5F] text-white rounded-2xl p-4 sm:p-6 shadow-lg mb-2 h-24 sm:h-28 md:h-32 lg:h-36 flex flex-col items-center justify-center min-w-[100px] sm:min-w-[120px] md:min-w-[140px]">
                   <div className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-bold leading-none">
                     {formatWeddingTime(date, currentLang.numberFormat.code)}
                   </div>
                 </div>
                 <p className="text-xs sm:text-sm font-medium text-gray-500 uppercase tracking-wider mt-3">
-                  {t('details.time')}
+                  {t("details.time")}
                 </p>
               </motion.div>
             </div>
@@ -151,31 +151,30 @@ export const WeddingDetailsCard = ({
               transition={{ duration: 0.5, delay: 0.7 }}
               className="text-center mb-8 px-2"
             >
-              <div className="relative inline-block w-full max-w-sm sm:max-w-md md:max-w-lg bg-gradient-to-r from-white/90 via-rose-50/80 to-white/90 backdrop-blur-sm rounded-2xl sm:rounded-3xl px-4 py-4 sm:px-6 sm:py-5 md:px-8 md:py-6 shadow-xl border border-rose-100/50 group/weekday hover:shadow-2xl transition-all duration-300">
+              <div className="relative inline-block w-full max-w-sm sm:max-w-md md:max-w-lg bg-gradient-to-r from-white/90 via-[#C8D5B9]/40 to-white/90 backdrop-blur-sm rounded-2xl sm:rounded-3xl px-4 py-4 sm:px-6 sm:py-5 md:px-8 md:py-6 shadow-xl border border-[#C8D5B9]/60 group/weekday hover:shadow-2xl transition-all duration-300">
                 {/* Decorative elements */}
-                <div className="absolute -top-1 -right-1 sm:-top-2 sm:-right-2 w-4 h-4 sm:w-6 sm:h-6 bg-gradient-to-br from-rose-400 to-pink-500 rounded-full opacity-60 group-hover/weekday:scale-110 transition-transform duration-300"></div>
-                <div className="absolute -bottom-1 -left-1 sm:-bottom-2 sm:-left-2 w-3 h-3 sm:w-4 sm:h-4 bg-gradient-to-br from-purple-400 to-indigo-500 rounded-full opacity-60 group-hover/weekday:scale-110 transition-transform duration-300"></div>
+                <div className="absolute -top-1 -right-1 sm:-top-2 sm:-right-2 w-4 h-4 sm:w-6 sm:h-6 bg-gradient-to-br from-[#8FAB8C] to-[#5E7A5F] rounded-full opacity-60 group-hover/weekday:scale-110 transition-transform duration-300"></div>
+                <div className="absolute -bottom-1 -left-1 sm:-bottom-2 sm:-left-2 w-3 h-3 sm:w-4 sm:h-4 bg-gradient-to-br from-[#C8D5B9] to-[#8FAB8C] rounded-full opacity-60 group-hover/weekday:scale-110 transition-transform duration-300"></div>
 
                 <div className="relative z-10">
                   <div className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 mb-3">
                     <span className="text-xl sm:text-2xl md:text-3xl">🗓️</span>
                     <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-serif text-gray-800 font-bold text-center leading-tight">
                       {date.toLocaleDateString(currentLang.numberFormat.code, {
-                        weekday: 'long',
+                        weekday: "long",
                       })}
                     </p>
-                    <span className="text-xl sm:text-2xl md:text-3xl">🗓️</span>
                   </div>
-                  <div className="w-16 sm:w-20 md:w-24 h-px bg-gradient-to-r from-transparent via-rose-400 to-transparent mx-auto mb-3"></div>
+                  <div className="w-16 sm:w-20 md:w-24 h-px bg-gradient-to-r from-transparent via-[#8FAB8C] to-transparent mx-auto mb-3"></div>
                   <p className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-600 font-medium">
                     {date.toLocaleDateString(currentLang.numberFormat.code, {
-                      month: 'long',
-                      day: 'numeric',
-                      year: 'numeric',
+                      month: "long",
+                      day: "numeric",
+                      year: "numeric",
                     })}
                   </p>
-                  <p className="text-xs sm:text-sm md:text-base text-rose-600 font-semibold mt-2">
-                    {t('details.mark-calendar')}
+                  <p className="text-xs sm:text-sm md:text-base text-[#5E7A5F] font-semibold mt-2">
+                    {t("details.mark-calendar")}
                   </p>
                 </div>
               </div>
@@ -195,12 +194,9 @@ export const WeddingDetailsCard = ({
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                className="inline-flex items-center gap-3 bg-gradient-to-r from-rose-500 via-pink-500 to-purple-500 text-white px-8 py-4 rounded-2xl font-semibold text-base sm:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 group/btn"
+                className="inline-flex items-center gap-3 bg-gradient-to-r from-[#5E7A5F] via-[#5E7A5F] to-[#8FAB8C] text-white px-8 py-4 rounded-2xl font-semibold text-base sm:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 group/btn"
               >
-                <span className="text-xl group-hover/btn:scale-110 transition-transform duration-200">
-                  📅
-                </span>
-                <span>{t('details.add-to-calendar')}</span>
+                <span>{t("details.add-to-calendar")}</span>
                 <motion.span
                   className="text-sm opacity-75"
                   animate={{ x: [0, 4, 0] }}
@@ -211,7 +207,7 @@ export const WeddingDetailsCard = ({
               </motion.a>
 
               <p className="text-xs sm:text-sm text-gray-500 mt-4 max-w-md mx-auto">
-                {t('details.message')}
+                {t("details.message")}
               </p>
             </motion.div>
           </div>
@@ -228,13 +224,13 @@ export const WeddingDetailsCard = ({
             className="bg-white rounded-3xl shadow-xl p-8 border border-gray-100 group hover:shadow-2xl transition-all duration-300"
           >
             <div className="text-center mb-6">
-              <div className="inline-block bg-gradient-to-r from-purple-100 to-indigo-100 rounded-full p-4 mb-4 group-hover:scale-110 transition-transform duration-300">
+              <div className="inline-block bg-gradient-to-r from-[#C8D5B9] to-[#8FAB8C]/40 rounded-full p-4 mb-4 group-hover:scale-110 transition-transform duration-300">
                 <div className="text-4xl">⛪</div>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800 mb-2">
-                {t('details.ceremony')}
+                {t("details.ceremony")}
               </h3>
-              <div className="w-16 h-px bg-purple-400 mx-auto"></div>
+              <div className="w-16 h-px bg-[#8FAB8C] mx-auto"></div>
             </div>
 
             <div className="space-y-4 text-center">
@@ -249,9 +245,9 @@ export const WeddingDetailsCard = ({
 
               <div className="bg-gray-50 rounded-xl p-4">
                 <p className="font-medium text-gray-800 text-sm sm:text-base">
-                  {t('details.time')}
+                  {t("details.time")}
                 </p>
-                <p className="text-purple-600 font-semibold text-sm sm:text-base">
+                <p className="text-[#5E7A5F] font-semibold text-sm sm:text-base">
                   {venue.ceremony.time}
                 </p>
               </div>
@@ -262,9 +258,9 @@ export const WeddingDetailsCard = ({
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-purple-500 to-indigo-500 text-white px-4 py-2 rounded-full text-sm font-medium hover:shadow-lg transition-all duration-300"
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#5E7A5F] via-[#5E7A5F] to-[#8FAB8C] text-white px-4 py-2 rounded-full text-sm font-medium hover:shadow-lg transition-all duration-300"
               >
-                📍 {t('details.get-directions')}
+                📍 {t("details.get-directions")}
               </motion.a>
             </div>
           </motion.div>
@@ -278,13 +274,13 @@ export const WeddingDetailsCard = ({
             className="bg-white rounded-3xl shadow-xl p-8 border border-gray-100 group hover:shadow-2xl transition-all duration-300"
           >
             <div className="text-center mb-6">
-              <div className="inline-block bg-gradient-to-r from-emerald-100 to-teal-100 rounded-full p-4 mb-4 group-hover:scale-110 transition-transform duration-300">
+              <div className="inline-block bg-gradient-to-r from-[#8FAB8C]/40 to-[#C8D5B9] rounded-full p-4 mb-4 group-hover:scale-110 transition-transform duration-300">
                 <div className="text-4xl">🎉</div>
               </div>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800 mb-2">
-                {t('details.reception')}
+                {t("details.reception")}
               </h3>
-              <div className="w-16 h-px bg-emerald-400 mx-auto"></div>
+              <div className="w-16 h-px bg-[#8FAB8C] mx-auto"></div>
             </div>
 
             <div className="space-y-4 text-center">
@@ -299,9 +295,9 @@ export const WeddingDetailsCard = ({
 
               <div className="bg-gray-50 rounded-xl p-4">
                 <p className="font-medium text-gray-800 text-sm sm:text-base">
-                  {t('details.time')}
+                  {t("details.time")}
                 </p>
-                <p className="text-emerald-600 font-semibold text-sm sm:text-base">
+                <p className="text-[#5E7A5F] font-semibold text-sm sm:text-base">
                   {venue.reception.time}
                 </p>
               </div>
@@ -312,9 +308,9 @@ export const WeddingDetailsCard = ({
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 to-teal-500 text-white px-4 py-2 rounded-full text-sm font-medium hover:shadow-lg transition-all duration-300"
+                className="inline-flex items-center gap-2 bg-gradient-to-r from-[#5E7A5F] via-[#5E7A5F] to-[#8FAB8C] text-white px-4 py-2 rounded-full text-sm font-medium hover:shadow-lg transition-all duration-300"
               >
-                📍 {t('details.get-directions')}
+                📍 {t("details.get-directions")}
               </motion.a>
             </div>
           </motion.div>
@@ -328,25 +324,25 @@ export const WeddingDetailsCard = ({
           transition={{ duration: 0.6, delay: 0.8 }}
           className="mt-12 text-center"
         >
-          <div className="bg-gradient-to-r from-rose-50 to-pink-50 rounded-2xl p-8 border border-rose-100">
+          <div className="bg-gradient-to-r from-[#C8D5B9]/30 to-[#C8D5B9]/60 rounded-2xl p-8 border border-[#C8D5B9]">
             <h4 className="text-lg sm:text-xl md:text-2xl font-semibold text-gray-800 mb-4">
-              {t('details.please-note')}
+              {t("details.please-note")}
             </h4>
             <div className="grid md:grid-cols-3 gap-6 text-xs sm:text-sm text-gray-600">
               <div className="flex flex-col items-center">
-                <div className="text-xl sm:text-2xl mb-2">👗</div>
-                <p className="font-medium">{t('details.dress-code')}</p>
-                <p>{t('details.formal-attire')}</p>
+                <div className="text-xl sm:text-2xl mb-2">👔👗</div>
+                <p className="font-medium">{t("details.dress-code")}</p>
+                <p>{t("details.formal-attire")}</p>
               </div>
               <div className="flex flex-col items-center">
-                <div className="text-xl sm:text-2xl mb-2">🚗</div>
-                <p className="font-medium">{t('details.parking')}</p>
-                <p>{t('details.valet-available')}</p>
+                <div className="text-xl sm:text-2xl mb-2">🚗🚙</div>
+                <p className="font-medium">{t("details.parking")}</p>
+                <p>{t("details.valet-available")}</p>
               </div>
               <div className="flex flex-col items-center">
-                <div className="text-xl sm:text-2xl mb-2">📱</div>
-                <p className="font-medium">{t('details.contact')}</p>
-                <p>+62 812 3456 7890</p>
+                <div className="text-xl sm:text-2xl mb-2">✉️📱</div>
+                <p className="font-medium">{t("details.contact")}</p>
+                <p>+52 81 1010 7414</p>
               </div>
             </div>
           </div>
