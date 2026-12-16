@@ -91,10 +91,10 @@ export const CoupleIntroduction = ({
               initial={{ scale: 0, rotate: -180 }}
               animate={{ scale: inView ? 1 : 0, rotate: inView ? 0 : -180 }}
               transition={{ duration: 1, delay: 0.5 }}
-              className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-xl border-4 border-rose-100"
+              className="w-16 h-16 bg-[#c3d0e1] rounded-full flex items-center justify-center shadow-xl border-4 border-white"
             >
               <span className="text-xl sm:text-2xl md:text-3xl animate-pulse">
-                💖
+                🩶
               </span>
             </motion.div>
           </div>
@@ -105,10 +105,10 @@ export const CoupleIntroduction = ({
               initial={{ scale: 0, rotate: -180 }}
               animate={{ scale: inView ? 1 : 0, rotate: inView ? 0 : -180 }}
               transition={{ duration: 1, delay: 0.5 }}
-              className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-xl border-4 border-rose-100"
+              className="w-12 h-12 bg-[#c3d0e1] rounded-full flex items-center justify-center shadow-xl border-4 border-white"
             >
               <span className="text-lg sm:text-xl md:text-2xl animate-pulse">
-                💖
+                🩶
               </span>
             </motion.div>
           </div>

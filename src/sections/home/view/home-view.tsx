@@ -1,15 +1,14 @@
-'use client';
+"use client";
 
-import { useState, useEffect } from 'react';
-import { useScrollSpy } from '@/hooks/use-scroll-spy';
-import { LetterAnimation } from '@/components';
+import { useState, useEffect } from "react";
+import { useScrollSpy } from "@/hooks/use-scroll-spy";
+import { LetterAnimation } from "@/components";
 import {
   HeroSection,
   CoupleIntroduction,
   WeddingDetailsCard,
   CountdownTimer,
   VenueInformation,
-  EventSchedule,
   RSVP,
   GalleryPreview,
   ClosingMessage,
@@ -17,8 +16,8 @@ import {
   NavigationFAB,
   MusicPlayer,
   ScrollProgressIndicator,
-} from '../components';
-import { NAVIGATION_SECTIONS, WEDDING_CONFIG } from '@/constants';
+} from "../components";
+import { NAVIGATION_SECTIONS, WEDDING_CONFIG } from "@/constants";
 
 export default function HomeView() {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -26,7 +25,7 @@ export default function HomeView() {
 
   // Auto-detect active section using scroll spy
   const activeSection = useScrollSpy(
-    NAVIGATION_SECTIONS.map((section) => section.id)
+    NAVIGATION_SECTIONS.map((section) => section.id),
   );
 
   useEffect(() => {
@@ -42,8 +41,8 @@ export default function HomeView() {
 
     if (element) {
       element.scrollIntoView({
-        behavior: 'smooth',
-        block: 'start',
+        behavior: "smooth",
+        block: "start",
       });
     }
   };
@@ -100,7 +99,6 @@ export default function HomeView() {
       {/* Venue Information */}
       <section id="venue" className="relative">
         <VenueInformation venue={WEDDING_CONFIG.venue} />
-        <EventSchedule />
       </section>
 
       {/* Gallery Preview */}

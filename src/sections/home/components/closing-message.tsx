@@ -20,7 +20,7 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
   return (
     <div
       ref={ref}
-      className="py-20 px-4 bg-gradient-to-br from-rose-100 to-pink-200"
+      className="py-20 px-4 bg-gradient-to-br from-white via-gray-100 to-[#c3d0e1c0]"
     >
       <div className="max-w-4xl mx-auto text-center">
         <motion.div
@@ -32,7 +32,7 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-gray-800 mb-6">
             {t("closing-message.title")}
           </h2>
-          <div className="w-24 h-px bg-rose-500 mx-auto mb-8"></div>
+          <div className="w-24 h-px bg-[#608F76] mx-auto mb-8"></div>
         </motion.div>
 
         <motion.div
@@ -47,7 +47,7 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
           <div className="text-base sm:text-lg text-gray-600">
             {t("closing-message.with-love")}
           </div>
-          <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-serif text-rose-600 mt-2">
+          <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-serif text-[#608F76] mt-2">
             Nora & Ricardo
           </div>
         </motion.div>

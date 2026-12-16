@@ -56,13 +56,13 @@ export const RSVP = () => {
 
   if (isSubmitted) {
     return (
-      <div className="py-20 px-4 bg-gradient-to-br from-rose-50 to-pink-100">
+      <div className="py-20 px-4 bg-gradient-to-br from-white to-[#C8D5B9]/40">
         <div className="max-w-2xl mx-auto text-center">
           <motion.div
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 0.5 }}
-            className="bg-white rounded-3xl p-12 shadow-xl border border-rose-100"
+            className="bg-white rounded-3xl p-12 shadow-xl border border-gray-500"
           >
             <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
               <span className="text-4xl">✅</span>
@@ -83,7 +83,7 @@ export const RSVP = () => {
   return (
     <div
       ref={ref}
-      className="py-20 px-4 bg-gradient-to-br from-rose-50 to-pink-100"
+      className="py-20 px-4 bg-gradient-to-br from-white to-[#C8D5B9]/40"
     >
       <div className="max-w-4xl mx-auto">
         {/* Header */}
@@ -96,7 +96,7 @@ export const RSVP = () => {
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-gray-800 mb-4">
             {t("rsvp.title")}
           </h2>
-          <div className="w-24 h-px bg-rose-400 mx-auto mb-6"></div>
+          <div className="w-24 h-px bg-[#608F76] mx-auto mb-6"></div>
           <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
             {t("rsvp.subtitle")}
           </p>
@@ -109,7 +109,7 @@ export const RSVP = () => {
             animate={{ opacity: inView ? 1 : 0, x: inView ? 0 : -50 }}
             transition={{ duration: 0.8, delay: 0.2 }}
           >
-            <div className="bg-white rounded-3xl p-8 shadow-xl border border-rose-100">
+            <div className="bg-white rounded-3xl p-8 shadow-xl border border-gray-300">
               <h3 className="text-xl sm:text-2xl md:text-3xl font-serif text-gray-800 mb-6 text-center">
                 {t("rsvp.confirm-attendance")}
               </h3>
@@ -130,11 +130,11 @@ export const RSVP = () => {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
+                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300"
                     placeholder={t("rsvp.full-name")}
                   />
                 </div>
-                {/* Email */}
+                {/* Email 
                 <div>
                   <label
                     htmlFor="email"
@@ -149,10 +149,10 @@ export const RSVP = () => {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
+                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300"
                     placeholder={t("rsvp.email-address")}
                   />
-                </div>
+                </div>*/}
                 {/* Attendance */}
                 <div>
                   <label
@@ -167,7 +167,7 @@ export const RSVP = () => {
                     value={formData.attendance}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
+                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300"
                   >
                     <option value="">{t("rsvp.please-select")}</option>
                     <option value="yes">{t("rsvp.yes-there")}</option>
@@ -188,7 +188,7 @@ export const RSVP = () => {
                       name="guests"
                       value={formData.guests}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
+                      className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300"
                     >
                       <option value="1">1 {t("rsvp.guest-count")}</option>
                       <option value="2">2 {t("rsvp.guests-count")}</option>
@@ -212,7 +212,7 @@ export const RSVP = () => {
                       name="dietaryRestrictions"
                       value={formData.dietaryRestrictions}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300"
+                      className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300"
                       placeholder={t("rsvp.dietary-placeholder")}
                     />
                   </div>
@@ -231,7 +231,7 @@ export const RSVP = () => {
                     value={formData.message}
                     onChange={handleChange}
                     rows={4}
-                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-rose-400 focus:border-transparent outline-none transition-all duration-300 resize-none"
+                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300 resize-none"
                     placeholder={t("rsvp.message-placeholder")}
                   />
                 </div>
@@ -239,7 +239,7 @@ export const RSVP = () => {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-rose-400 to-pink-500 text-white py-4 px-6 rounded-xl font-medium text-base sm:text-lg hover:from-rose-500 hover:to-pink-600 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+                  className="w-full bg-gradient-to-r from-[#5E7A5F] via-[#5E7A5F] to-[#8FAB8C] text-white py-4 px-6 rounded-xl font-medium text-base sm:text-lg hover:from-[#2b3b2b] hover:via-[#516152] hover:to-[#2b3b2b] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
                 >
                   {t("rsvp.send-rsvp")}
                 </button>
@@ -255,10 +255,10 @@ export const RSVP = () => {
             className="space-y-8"
           >
             {/* RSVP Deadline */}
-            <div className="bg-white rounded-2xl p-6 shadow-lg border border-rose-100">
+            <div className="bg-white rounded-2xl p-6 shadow-lg border border-gray-300">
               <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center mr-4">
-                  <span className="text-rose-600 text-xl">⏰</span>
+                <div className="w-12 h-12 bg-[#C8D5B9] rounded-full flex items-center justify-center mr-4">
+                  <span className="text-[#C8D5B9] text-xl">⏰</span>
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-800 text-sm sm:text-base">
@@ -275,10 +275,10 @@ export const RSVP = () => {
             </div>
 
             {/* Contact Info */}
-            <div className="bg-white rounded-2xl p-6 shadow-lg border border-rose-100">
+            <div className="bg-white rounded-2xl p-6 shadow-lg border border-gray-300">
               <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
-                  <span className="text-blue-600 text-xl">📞</span>
+                <div className="w-12 h-12 bg-[#C8D5B9] rounded-full flex items-center justify-center mr-4">
+                  <span className="text-[#C8D5B9] text-xl">📞</span>
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-800 text-sm sm:text-base">
@@ -318,10 +318,10 @@ export const RSVP = () => {
             </div>
 
             {/* Gift Registry */}
-            <div className="bg-gradient-to-br from-amber-50 to-yellow-50 rounded-2xl p-6 shadow-lg border border-amber-100">
+            <div className="bg-white rounded-2xl p-6 shadow-lg border border-gray-300">
               <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4">
-                  <span className="text-amber-600 text-xl">🎁</span>
+                <div className="w-12 h-12 bg-[#C8D5B9] rounded-full flex items-center justify-center mr-4">
+                  <span className="text-[#C8D5B9] text-xl">🎁</span>
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-800 text-sm sm:text-base">
@@ -335,17 +335,6 @@ export const RSVP = () => {
               <p className="text-gray-600 text-xs sm:text-sm mb-4">
                 {t("rsvp.registry-text")}
               </p>
-              <div className="flex flex-wrap gap-2">
-                <span className="bg-white/60 px-3 py-1 rounded-full text-xs font-medium text-gray-700">
-                  Gank Now
-                </span>
-                <span className="bg-white/60 px-3 py-1 rounded-full text-xs font-medium text-gray-700">
-                  Fantia
-                </span>
-                <span className="bg-white/60 px-3 py-1 rounded-full text-xs font-medium text-gray-700">
-                  Trakteer
-                </span>
-              </div>
             </div>
           </motion.div>
         </div>

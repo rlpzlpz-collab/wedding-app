@@ -108,12 +108,12 @@
     "journey-title": "Nuestro Camino Juntos",
     "journey-subtitle": "Echa un vistazo a nuestra hermosa historia de amor a través de estos momentos especiales",
     "view-full": "Ver Galería Completa",
-    "engagement": "Nuestra foto de compromiso",
-    "travel": "Aventuras juntos",
-    "date": "Recuerdos de nuestra primera cita",
+    "first-photo": "Nuestra primera foto juntos",
+    "recent-photo": "Una foto reciente juntos",
+    "paris": "De noche en Paris",
     "proposal": "El momento de la propuesta",
-    "family": "Con nuestras familias",
-    "friends": "Celebrando con amigos"
+    "adventure": "Por más aventuras",
+    "travel": "Por más viajes"
   },
   "rsvp": {
     "title": "Confirma tu Asistencia",
@@ -141,7 +141,7 @@
     "dietary-placeholder": "¿Alguna alergia o necesidad alimenticia?",
     "message-couple": "Mensaje para los Novios",
     "message-placeholder": "Comparte tus buenos deseos para la feliz pareja...",
-    "send-rsvp": "Enviar Confirmación 💕",
+    "send-rsvp": "Enviar Confirmación 🤍",
     "thank-you-received": "Hemos recibido tu confirmación. ¡No podemos esperar para celebrar contigo!",
     "deadline": "Fecha Límite para Confirmar",
     "deadline-date": "13 de febrero de 2027",
@@ -150,7 +150,7 @@
     "questions-help": "¡Estamos para ayudarte!",
     "gift-registry": "Mesa de Regalos",
     "presence-present": "Tu presencia es el único regalo que necesitamos",
-    "registry-text": "Si deseas honrarnos con un regalo, estamos registrados en:"
+    "registry-text": "Si deseas honrarnos con un regalo, contaremos con sobres nuestra mesa de bienvenida"
   },
   "navigation": {
     "home": "Inicio",

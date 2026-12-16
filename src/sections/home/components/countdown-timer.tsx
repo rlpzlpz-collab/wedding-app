@@ -1,16 +1,16 @@
-'use client';
+"use client";
 
-import { useState, useEffect } from 'react';
-import { motion } from 'motion/react';
-import { useInView } from 'react-intersection-observer';
-import { useTranslation } from 'react-i18next';
+import { useState, useEffect } from "react";
+import { motion } from "motion/react";
+import { useInView } from "react-intersection-observer";
+import { useTranslation } from "react-i18next";
 
 interface CountdownTimerProps {
   targetDate: Date;
 }
 
 export const CountdownTimer = ({ targetDate }: CountdownTimerProps) => {
-  const { t } = useTranslation('home');
+  const { t } = useTranslation("home");
 
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
@@ -33,7 +33,7 @@ export const CountdownTimer = ({ targetDate }: CountdownTimerProps) => {
         const days = Math.floor(distance / (1000 * 60 * 60 * 24));
 
         const hours = Math.floor(
-          (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+          (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60),
         );
 
         const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
@@ -50,31 +50,31 @@ export const CountdownTimer = ({ targetDate }: CountdownTimerProps) => {
 
   const timeUnits = [
     {
-      label: t('details.day'),
+      label: t("details.day"),
       value: timeLeft.days,
-      color: 'from-rose-400 to-pink-500',
+      color: "from-[#8799a7] to-[#9AAFC2]",
     },
     {
-      label: t('details.hours'),
+      label: t("details.hours"),
       value: timeLeft.hours,
-      color: 'from-purple-400 to-indigo-500',
+      color: "from-[#9AAFC2] to-[#7D9AB3]",
     },
     {
-      label: t('details.minutes'),
+      label: t("details.minutes"),
       value: timeLeft.minutes,
-      color: 'from-blue-400 to-cyan-500',
+      color: "from-[#CAD5DF] to-[#9AAFC2]",
     },
     {
-      label: t('details.seconds'),
+      label: t("details.seconds"),
       value: timeLeft.seconds,
-      color: 'from-emerald-400 to-teal-500',
+      color: "from-[#c3d0e1] to-[#CAD5DF]",
     },
   ];
 
   return (
     <div
       ref={ref}
-      className="py-16 px-4 bg-gradient-to-br from-gray-50 to-rose-50/30"
+      className="py-16 px-4 bg-gradient-to-br from-white via-gray-100 to-[#c3d0e1c0]"
     >
       <div className="max-w-4xl mx-auto text-center">
         {/* Header */}
@@ -85,11 +85,11 @@ export const CountdownTimer = ({ targetDate }: CountdownTimerProps) => {
           className="mb-12"
         >
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif text-gray-800 mb-4">
-            {t('details.countdown-title')}
+            {t("details.countdown-title")}
           </h2>
-          <div className="w-24 h-px bg-rose-400 mx-auto mb-4"></div>
+          <div className="w-24 h-px bg-[#608F76] mx-auto mb-4"></div>
           <p className="text-gray-600 text-base sm:text-lg md:text-xl">
-            {t('details.countdown-subtitle')}
+            {t("details.countdown-subtitle")}
           </p>
         </motion.div>
 
@@ -107,7 +107,7 @@ export const CountdownTimer = ({ targetDate }: CountdownTimerProps) => {
               transition={{
                 duration: 0.6,
                 delay: index * 0.1 + 0.2,
-                type: 'spring',
+                type: "spring",
                 stiffness: 100,
               }}
               className="relative group"
@@ -123,7 +123,7 @@ export const CountdownTimer = ({ targetDate }: CountdownTimerProps) => {
                   <div
                     className={`text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold bg-gradient-to-br ${unit.color} bg-clip-text text-transparent mb-2`}
                   >
-                    {unit.value.toString().padStart(2, '0')}
+                    {unit.value.toString().padStart(2, "0")}
                   </div>
                   <div className="text-gray-600 font-medium text-xs sm:text-sm md:text-base uppercase tracking-wider">
                     {unit.label}
@@ -149,12 +149,12 @@ export const CountdownTimer = ({ targetDate }: CountdownTimerProps) => {
           <div className="inline-block bg-white/60 backdrop-blur-sm rounded-full px-6 py-3 shadow-md border border-white/40">
             <p className="text-gray-700 font-medium text-sm sm:text-base md:text-lg">
               {timeLeft.days > 0
-                ? `${timeLeft.days} ${t('details.days-until')}`
+                ? `${timeLeft.days} ${t("details.days-until")}`
                 : timeLeft.hours > 0
-                ? `${timeLeft.hours} ${t('details.hours-until')}`
-                : timeLeft.minutes > 0
-                ? `${timeLeft.minutes} ${t('details.minutes-until')}`
-                : t('details.moment-arrived')}
+                  ? `${timeLeft.hours} ${t("details.hours-until")}`
+                  : timeLeft.minutes > 0
+                    ? `${timeLeft.minutes} ${t("details.minutes-until")}`
+                    : t("details.moment-arrived")}
             </p>
           </div>
         </motion.div>
