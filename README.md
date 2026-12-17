@@ -85,7 +85,9 @@ Open [http://localhost:3000](http://localhost:3000) to view the application.
 
 ```bash
 # Test with guest name
-http://localhost:3000?to=John%20Doe
+1 persona: http://localhost:3000?to=Carlos%20Pérez&pax=1
+2 personas: http://localhost:3000?to=Familia%20López&pax=2
+Sin pax: no aparece ningún texto.
 ```
 
 ## 📁 Project Structure

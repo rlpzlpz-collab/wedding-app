@@ -9,6 +9,7 @@ import {
 import type { WeddingConfigType } from "@/types";
 import { useTranslation } from "react-i18next";
 import { useTranslate } from "@/locales";
+import { useSearchParams } from "next/navigation";
 
 interface WeddingDetailsCardProps {
   date: Date;
@@ -21,6 +22,9 @@ export const WeddingDetailsCard = ({
 }: WeddingDetailsCardProps) => {
   const { currentLang } = useTranslate();
   const { t } = useTranslation("home");
+  const searchParams = useSearchParams();
+  const pax = searchParams.get("pax");
+  const passes = pax === "1" ? 1 : pax === "2" ? 2 : null;
 
   const calendarEvent = {
     title: t("details.our-wedding-day"),
@@ -328,7 +332,18 @@ export const WeddingDetailsCard = ({
             <h4 className="text-lg sm:text-xl md:text-2xl font-semibold text-gray-800 mb-4">
               {t("details.please-note")}
             </h4>
-            <div className="grid md:grid-cols-3 gap-6 text-xs sm:text-sm text-gray-600">
+            <div className="grid md:grid-cols-4 gap-6 text-xs sm:text-sm text-gray-600">
+              <div className="flex flex-col items-center">
+                <div className="text-xl sm:text-2xl mb-2">✉️📃</div>
+                <p className="font-medium">{t("details.invitation")}</p>
+                {passes && (
+                  <p>
+                    {passes === 1
+                      ? t("details.invitation-for-1")
+                      : t("details.invitation-for-2")}
+                  </p>
+                )}
+              </div>
               <div className="flex flex-col items-center">
                 <div className="text-xl sm:text-2xl mb-2">👔👗</div>
                 <p className="font-medium">{t("details.dress-code")}</p>

@@ -170,7 +170,7 @@ export const LetterAnimation = ({
                         </p>
                       )}
                       <h3 className="text-lg sm:text-xl font-serif text-gray-800 mb-2">
-                        {coupleName}
+                        {t("letter.from")}: {coupleName}
                       </h3>
                       <p className="text-xs sm:text-sm text-gray-500 font-serif italic">
                         {t("letter.invitation-title")}

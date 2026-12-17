@@ -15,12 +15,13 @@ export const WEDDING_CONFIG = {
   venue: {
     ceremony: {
       name: "Parroquia del Rosario de Monterrey",
-      address: "Río Támesis 101, Roma, Distrito Tec, 64700 Monterrey, N.L.",
+      address:
+        "Río Támesis 101, Roma, Distrito Tec, 64700, Monterrey, Nuevo León",
       time: "4:00 PM",
     },
     reception: {
       name: "La Herencia Monterrey",
-      address: "Quinta San Jorge, 67318 Santiago, N.L.",
+      address: "Carr. Nacional, Quinta San Jorge, 67318, Santiago, Nuevo León",
       time: "8:00 PM",
     },
   },

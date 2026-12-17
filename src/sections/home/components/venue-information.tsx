@@ -77,8 +77,7 @@ export const VenueInformation = ({ venue }: VenueInformationProps) => {
                 <div className="space-y-2 text-xs sm:text-sm text-gray-600">
                   <p>• {t("venue.arrive-early")}</p>
                   <p>• {t("venue.unplugged")}</p>
-                  <p>• {t("venue.parking")}</p>
-                  <p>• {t("venue.wheelchair")}</p>
+                  <p>• {t("venue.parking-ceremony")}</p>
                 </div>
               </div>
 
@@ -130,10 +129,9 @@ export const VenueInformation = ({ venue }: VenueInformationProps) => {
                   {t("venue.reception-details")}
                 </h5>
                 <div className="space-y-2 text-xs sm:text-sm text-gray-600">
-                  <p>• {t("venue.welcome-drink")}</p>
                   <p>• {t("venue.open-bar")}</p>
                   <p>• {t("venue.dancing")}</p>
-                  <p>• {t("venue.valet")}</p>
+                  <p>• {t("venue.parking-reception")}</p>
                 </div>
               </div>
 

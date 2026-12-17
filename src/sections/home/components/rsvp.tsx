@@ -4,15 +4,17 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import { useInView } from "react-intersection-observer";
 import { useTranslation } from "react-i18next";
+import { useSearchParams } from "next/navigation";
 
 export const RSVP = () => {
   const { t } = useTranslation("home");
+  const searchParams = useSearchParams();
+  const [isSending, setIsSending] = useState(false);
+  const [hasError, setHasError] = useState(false);
 
   const [formData, setFormData] = useState({
     name: "",
-    email: "",
     attendance: "",
-    guests: "1",
     dietaryRestrictions: "",
     message: "",
   });
@@ -24,23 +26,30 @@ export const RSVP = () => {
     threshold: 0.2,
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Here you would typically send the data to your backend
-    setIsSubmitted(true);
+    setIsSending(true);
+    setHasError(false);
 
-    // Reset form after 3 seconds
-    setTimeout(() => {
-      setIsSubmitted(false);
-      setFormData({
-        name: "",
-        email: "",
-        attendance: "",
-        guests: "1",
-        dietaryRestrictions: "",
-        message: "",
+    try {
+      const res = await fetch("/api/rsvp", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          ...formData,
+          guest: searchParams.get("to") || "",
+          pax: searchParams.get("pax") || "",
+        }),
       });
-    }, 3000);
+
+      if (!res.ok) throw new Error();
+
+      setIsSubmitted(true);
+    } catch {
+      setHasError(true);
+    } finally {
+      setIsSending(false);
+    }
   };
 
   const handleChange = (
@@ -134,25 +143,6 @@ export const RSVP = () => {
                     placeholder={t("rsvp.full-name")}
                   />
                 </div>
-                {/* Email 
-                <div>
-                  <label
-                    htmlFor="email"
-                    className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
-                  >
-                    {t("rsvp.email-address")} *
-                  </label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                    className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300"
-                    placeholder={t("rsvp.email-address")}
-                  />
-                </div>*/}
                 {/* Attendance */}
                 <div>
                   <label
@@ -174,29 +164,6 @@ export const RSVP = () => {
                     <option value="no">{t("rsvp.no-cant")}</option>
                   </select>
                 </div>
-                {/* Number of Guests */}
-                {formData.attendance === "yes" && (
-                  <div>
-                    <label
-                      htmlFor="guests"
-                      className="block text-xs sm:text-sm font-medium text-gray-700 mb-2"
-                    >
-                      {t("rsvp.number-guests")}
-                    </label>
-                    <select
-                      id="guests"
-                      name="guests"
-                      value={formData.guests}
-                      onChange={handleChange}
-                      className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-green-900 focus:border-transparent outline-none transition-all duration-300"
-                    >
-                      <option value="1">1 {t("rsvp.guest-count")}</option>
-                      <option value="2">2 {t("rsvp.guests-count")}</option>
-                      <option value="3">3 {t("rsvp.guests-count")}</option>
-                      <option value="4">4 {t("rsvp.guests-count")}</option>
-                    </select>
-                  </div>
-                )}
                 {/* Dietary Restrictions */}
                 {formData.attendance === "yes" && (
                   <div>
@@ -239,10 +206,16 @@ export const RSVP = () => {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-[#5E7A5F] via-[#5E7A5F] to-[#8FAB8C] text-white py-4 px-6 rounded-xl font-medium text-base sm:text-lg hover:from-[#2b3b2b] hover:via-[#516152] hover:to-[#2b3b2b] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+                  disabled={isSending}
+                  className="w-full bg-gradient-to-r from-[#5E7A5F] via-[#5E7A5F] to-[#8FAB8C] text-white py-4 px-6 rounded-xl font-medium text-base sm:text-lg hover:from-[#2b3b2b] hover:via-[#516152] hover:to-[#2b3b2b] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1 disabled:opacity-60"
                 >
-                  {t("rsvp.send-rsvp")}
+                  {isSending ? t("rsvp.sending") : t("rsvp.send-rsvp")}
                 </button>
+                {hasError && (
+                  <p className="text-sm text-red-600 text-center mt-3">
+                    {t("rsvp.error")}
+                  </p>
+                )}
               </form>
             </div>
           </motion.div>
