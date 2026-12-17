@@ -118,7 +118,7 @@ export const HeroSection = ({
                 onClick={() => onScrollToSection("rsvp")}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-gradient-to-r from-[#9CB8A9] to-[#608F76] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base md:text-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
+                className="bg-gradient-to-r from-[#5E7A5F] via-[#5E7A5F] to-[#8FAB8C] text-white px-6 sm:px-8 py-3 sm:py-4 rounded-full font-semibold text-sm sm:text-base md:text-lg shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
               >
                 {t("navigation.rsvp")}
               </motion.button>

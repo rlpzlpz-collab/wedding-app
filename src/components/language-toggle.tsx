@@ -59,13 +59,13 @@ export function LanguageToggle() {
         className="absolute inset-0 rounded-lg sm:rounded-xl opacity-0 group-hover:opacity-10 transition-opacity duration-300"
         style={{
           background:
-            "radial-gradient(circle at center, #3b82f6 0%, transparent 70%)",
+            "radial-gradient(circle at center, #727f6e 0%, transparent 70%)",
         }}
       />
 
       {/* Active State Background */}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-indigo-500/10 rounded-lg sm:rounded-xl"
+        className="absolute inset-0 bg-gradient-to-r from-green-500/10 to-green-500/20 rounded-lg sm:rounded-xl"
         initial={{ scale: 0, opacity: 0 }}
         whileHover={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.3 }}

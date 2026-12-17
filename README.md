@@ -122,22 +122,22 @@ Edit `src/constants/wedding.ts` to configure wedding details:
 ```typescript
 export const WEDDING_CONFIG = {
   bride: {
-    name: 'Sarah',
-    fullName: 'Sarah Johnson',
+    name: "Sarah",
+    fullName: "Sarah Johnson",
   },
   groom: {
-    name: 'Mike',
-    fullName: 'Michael Smith',
+    name: "Mike",
+    fullName: "Michael Smith",
   },
-  date: new Date('2024-12-25T15:30:00'),
+  date: new Date("2024-12-25T15:30:00"),
   venue: {
     ceremony: {
-      name: 'Beautiful Garden',
-      address: 'Jl. Taman Indah No. 123',
+      name: "Beautiful Garden",
+      address: "Jl. Taman Indah No. 123",
     },
     reception: {
-      name: 'Grand Ballroom',
-      address: 'Jl. Kemewahan No. 456',
+      name: "Grand Ballroom",
+      address: "Jl. Kemewahan No. 456",
     },
   },
 };
@@ -149,8 +149,8 @@ Edit `src/constants/navigation.ts` to configure navigation menu:
 
 ```typescript
 export const NAVIGATION_SECTIONS = [
-  { id: 'hero', label: 'Home', icon: '🏠' },
-  { id: 'couple', label: 'Couple', icon: '💑' },
+  { id: "hero", label: "Home", icon: "🏠" },
+  { id: "couple", label: "Couple", icon: "💑" },
   // ...
 ];
 ```

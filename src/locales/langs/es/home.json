@@ -4,8 +4,7 @@
     "dear": "Estimado(a)",
     "you-are-invited": "Estás invitado a nuestra boda",
     "to": "para",
-    "invitation-title": "Te invitamos a compartir la alegría de nuestro día especial",
-    "invitation-quote": "Mi mundo cambió en el momento en que te conocí...",
+    "invitation-title": "Nos encantaría celebrar este día tan especial junto a ti",
     "click-to-open-hover": "Haz clic para abrir la invitación",
     "click-to-open": "Haz clic en la invitación para abrirla",
     "opening-the-invitation": "Abriendo la invitación..."
@@ -18,7 +17,7 @@
     "contact": "¿Dudas? Contáctanos"
   },
   "hero": {
-    "welcome": "BIENVENIDOS A NUESTRA BODA",
+    "welcome": "BIENVENIDOS A",
     "together": "Juntos",
     "scroll-down": "Desliza hacia abajo",
     "scroll-to-explore": "Desliza para conocer nuestra historia de amor",
@@ -28,10 +27,10 @@
   },
   "couple": {
     "title": "Conoce a la feliz pareja",
-    "bride-description": "Un alma hermosa con un corazón lleno de amor y sueños de un maravilloso futuro juntos.",
-    "groom-description": "Una pareja amable y cariñosa que llena de alegría y risas cada día.",
+    "bride-description": "Su ternura y su forma de ver la vida hacen que todo sea más divertido. Con ella, hasta los días más sencillos se vuelven especiales.",
+    "groom-description": "Siempre tiene una sonrisa y un gesto amable para los demás. Con él, cualquier momento se vuelve un buen recuerdo.",
     "our-story": "Nuestra historia de amor",
-    "story-text": "Nuestro camino comenzó con un simple hola y se ha convertido en la historia de amor más hermosa. Estamos emocionados de compartir este día especial con todos ustedes.",
+    "story-text": "Nuestro camino comenzó con un simple hola y después de muchas aventuras juntos, estamos emocionados de compartir este día tan especial con todos ustedes.",
     "the-groom": "El Novio",
     "the-bride": "La Novia",
     "love-quote": "Después de todo este tiempo. Siempre.",
@@ -54,7 +53,7 @@
     "hours-until": "horas para que digamos \"¡Sí, acepto!\"",
     "minutes-until": "minutos para que digamos \"¡Sí, acepto!\"",
     "moment-arrived": "¡Ha llegado el momento! 💕",
-    "join-us-text": "Acompáñanos mientras intercambiamos votos y celebramos el comienzo de nuestra vida juntos",
+    "join-us-text": "Acompáñanos mientras intercambiamos votos y celebramos juntos esta nueva etapa de nuestras vidas.",
     "mark-calendar": "¡Marca tu calendario!",
     "add-to-calendar": "Agregar al Calendario",
     "message": "¡No te pierdas nuestro día especial! Agrega este evento a tu calendario y te enviaremos un recordatorio.",
@@ -66,7 +65,8 @@
     "formal-attire": "Formal",
     "parking": "Estacionamiento",
     "valet-available": "Disponible",
-    "contact": "Contacto",
+    "adults-only": "Evento para Adultos",
+    "kids": "No Niños",
     "our-wedding-day": "Nuestro Día de Boda",
     "join-us": "¡Acompáñanos en nuestro día especial!"
   },

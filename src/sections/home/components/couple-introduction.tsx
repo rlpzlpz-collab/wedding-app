@@ -94,7 +94,7 @@ export const CoupleIntroduction = ({
               className="w-16 h-16 bg-[#c3d0e1] rounded-full flex items-center justify-center shadow-xl border-4 border-white"
             >
               <span className="text-xl sm:text-2xl md:text-3xl animate-pulse">
-                🩶
+                🤍
               </span>
             </motion.div>
           </div>
@@ -108,7 +108,7 @@ export const CoupleIntroduction = ({
               className="w-12 h-12 bg-[#c3d0e1] rounded-full flex items-center justify-center shadow-xl border-4 border-white"
             >
               <span className="text-lg sm:text-xl md:text-2xl animate-pulse">
-                🩶
+                🤍
               </span>
             </motion.div>
           </div>

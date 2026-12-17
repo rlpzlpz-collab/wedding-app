@@ -24,10 +24,11 @@ export const LetterAnimation = ({
   const [isHovered, setIsHovered] = useState(false);
 
   const handleClick = () => {
+    if (isOpening) return;
     setIsOpening(true);
     setTimeout(() => {
       onOpen();
-    }, 2500);
+    }, 7000);
   };
 
   return (
@@ -128,7 +129,7 @@ export const LetterAnimation = ({
                     scale: isHovered ? 1.1 : 1,
                     rotate: isHovered ? 5 : 0,
                   }}
-                  transition={{ duration: 0.3 }}
+                  transition={{ duration: 0.4 }}
                 >
                   <div className="text-white text-xl font-bold">🤍</div>
                 </motion.div>
@@ -171,12 +172,9 @@ export const LetterAnimation = ({
                       <h3 className="text-lg sm:text-xl font-serif text-gray-800 mb-2">
                         {coupleName}
                       </h3>
-                      <p className="text-sm sm:text-base text-gray-600 mb-4">
+                      <p className="text-xs sm:text-sm text-gray-500 font-serif italic">
                         {t("letter.invitation-title")}
                       </p>
-                      <div className="text-xs sm:text-sm text-gray-500 font-serif italic">
-                        &ldquo;{t("letter.invitation-quote")}&rdquo;
-                      </div>
                     </div>
                   </motion.div>
                 )}
@@ -263,8 +261,8 @@ export const LetterAnimation = ({
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.5, delay: 1 }}
-            className="absolute inset-0 bg-white/80 backdrop-blur-sm flex items-center justify-center"
+            transition={{ duration: 1, delay: 5.5 }}
+            className="absolute inset-0 bg-[#f4f1ec]/90 backdrop-blur-sm flex items-center justify-center"
           >
             <div className="text-center">
               <motion.div

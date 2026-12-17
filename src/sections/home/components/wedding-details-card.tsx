@@ -340,9 +340,9 @@ export const WeddingDetailsCard = ({
                 <p>{t("details.valet-available")}</p>
               </div>
               <div className="flex flex-col items-center">
-                <div className="text-xl sm:text-2xl mb-2">✉️📱</div>
-                <p className="font-medium">{t("details.contact")}</p>
-                <p>+52 81 1010 7414</p>
+                <div className="text-xl sm:text-2xl mb-2">💃🏻🕺🏻</div>
+                <p className="font-medium">{t("details.adults-only")}</p>
+                <p>{t("details.kids")}</p>
               </div>
             </div>
           </div>

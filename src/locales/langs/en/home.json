@@ -4,8 +4,7 @@
     "dear": "Dear",
     "you-are-invited": "You are invited to our wedding",
     "to": "to",
-    "invitation-title": "Inviting you to share in the joy of our wedding day",
-    "invitation-quote": "You changed my world the moment I met you...",
+    "invitation-title": "We would love to celebrate this special day with you",
     "click-to-open-hover": "Click to open the invitation",
     "click-to-open": "Click the invitation to open",
     "opening-the-invitation": "Opening the invitation..."
@@ -18,7 +17,7 @@
     "contact": "Questions? Contact us"
   },
   "hero": {
-    "welcome": "Welcome to Our Wedding",
+    "welcome": "Welcome to",
     "together": "Together",
     "scroll-down": "Scroll Down",
     "scroll-to-explore": "Scroll to explore our love story",
@@ -28,10 +27,10 @@
   },
   "couple": {
     "title": "Meet the Happy Couple",
-    "bride-description": "A beautiful soul with a heart full of love and dreams of a wonderful future together.",
-    "groom-description": "A kind and caring partner who brings joy and laughter to every day.",
+    "bride-description": "Her tenderness and her way of seeing life make everything more fun. With her, even the simplest days become special.",
+    "groom-description": "He always has a smile and a kind gesture for others. With him, any moment becomes a cherished memory.",
     "our-story": "Our Love Story",
-    "story-text": "Our journey began with a simple hello and has blossomed into the most beautiful love story. We're excited to share this special day with all of you.",
+    "story-text": "Our journey began with a simple hello, and after many adventures together, we are thrilled to share this special day with all of you.",
     "the-groom": "The Groom",
     "the-bride": "The Bride",
     "love-quote": "After all this time. Always.",
@@ -54,7 +53,7 @@
     "hours-until": "hours until we say \"I do!\"",
     "minutes-until": "minutes until we say \"I do!\"",
     "moment-arrived": "The moment has arrived! 💕",
-    "join-us-text": "Please join us as we exchange vows and celebrate the beginning of our journey together",
+    "join-us-text": "Join us as we exchange vows and celebrate this new chapter in our lives together",
     "mark-calendar": "Mark your calendar!",
     "add-to-calendar": "Add to Calendar",
     "message": "Don't miss our special day! Add this event to your calendar and we'll send you a reminder.",
@@ -66,7 +65,8 @@
     "formal-attire": "Formal Attire",
     "parking": "Parking",
     "valet-available": "Valet Available",
-    "contact": "Contact",
+    "adults-only": "Event for adults",
+    "kids": "No children",
     "our-wedding-day": "Our Wedding Day",
     "join-us": "Join us for our special day!"
   },
