@@ -114,8 +114,8 @@ export default function HomeView() {
       {/* Closing Message */}
       <section id="closing" className="relative">
         <ClosingMessage
-          bride={WEDDING_CONFIG.bride.fullName}
-          groom={WEDDING_CONFIG.groom.fullName}
+          bride={WEDDING_CONFIG.bride.name}
+          groom={WEDDING_CONFIG.groom.name}
         />
       </section>
 
