@@ -109,9 +109,7 @@ export function NavigationButton({
       <motion.div
         className="absolute inset-0 rounded-lg sm:rounded-xl opacity-0 group-hover:opacity-10 transition-opacity duration-300"
         style={{
-          background: `radial-gradient(circle at center, ${getRippleColor(
-            section.gradient,
-          )} 0%, transparent 70%)`,
+          background: `radial-gradient(circle at center, ${getRippleColor()} 0%, transparent 70%)`,
         }}
       />
     </motion.button>
@@ -119,6 +117,4 @@ export function NavigationButton({
 }
 
 // Helper function to get ripple color
-const getRippleColor = (gradient: string): string => {
-  return "#8799a7";
-};
+const getRippleColor = (): string => "#727f6e";

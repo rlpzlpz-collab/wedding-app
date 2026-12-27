@@ -1,15 +1,15 @@
-'use client';
+"use client";
 
-import dayjs from 'dayjs';
-import { useCallback } from 'react';
-import { useTranslation } from 'react-i18next';
+import dayjs from "dayjs";
+import { useCallback } from "react";
+import { useTranslation } from "react-i18next";
 
-import { useRouter } from 'next/navigation';
+import { useRouter } from "next/navigation";
 
-import { allLangs } from './all-langs';
-import { fallbackLng, changeLangMessages as messages } from './config-locales';
-import type resources from '@/types/resources';
-import { toast } from 'sonner';
+import { allLangs } from "./all-langs";
+import { fallbackLng, changeLangMessages as messages } from "./config-locales";
+import type resources from "@/types/resources";
+import { toast } from "sonner";
 
 // ----------------------------------------------------------------------
 
@@ -29,14 +29,14 @@ export function useTranslate(ns?: typeof resources) {
         const langChangePromise = i18n.changeLanguage(newLang);
 
         const currentMessages =
-          messages[newLang as keyof typeof messages] || messages.id;
+          messages[newLang as keyof typeof messages] || messages.es;
 
         toast.promise(langChangePromise, {
           loading: currentMessages.loading,
           success: () => currentMessages.success,
           error: currentMessages.error,
           id: `lang-change-${newLang}`,
-          position: 'top-right',
+          position: "top-right",
           closeButton: true,
         });
 
@@ -49,7 +49,7 @@ export function useTranslate(ns?: typeof resources) {
         console.error(error);
       }
     },
-    [currentLang, i18n, router]
+    [currentLang, i18n, router],
   );
 
   return {

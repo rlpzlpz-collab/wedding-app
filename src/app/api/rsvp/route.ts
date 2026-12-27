@@ -21,6 +21,7 @@ export async function POST(req: Request) {
     });
 
     if (!res.ok) throw new Error("Error en el script");
+
     return NextResponse.json({ ok: true });
   } catch {
     return NextResponse.json({ ok: false }, { status: 500 });

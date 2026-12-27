@@ -48,7 +48,7 @@ export const ClosingMessage = ({ bride, groom }: ClosingMessageProps) => {
             {t("closing-message.with-love")}
           </div>
           <div className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-serif text-[#608F76] mt-2">
-            Nora & Ricardo
+            {bride} & {groom}
           </div>
         </motion.div>
 
